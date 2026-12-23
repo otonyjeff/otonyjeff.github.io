@@ -1,4 +1,171 @@
-<!doctype html>
-<!-- Only used if the whole repository is published instead of docs/: forwards visitors to the site. -->
-<html lang="en"><head><meta charset="utf-8"><title>Fathom</title><meta http-equiv="refresh" content="0; url=docs/"><link rel="canonical" href="docs/"></head>
-<body><p><a href="docs/">Open Fathom</a></p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pocket-foundry - Run Factorio on Your Android Phone</title>
+<meta name="description" content="pocket-foundry lets you play your own copy of Factorio on Android using the official Linux ARM64 build, running natively on your phone's GPU with no emulation and an on-screen controller.">
+<meta name="keywords" content="pocket-foundry, adreno, android, factorio, linux-arm64, mesa, termux-x11, turnip, zink, factorio android, play factorio on phone">
+<meta name="author" content="pocket-foundry">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f2937">
+<link rel="canonical" href="https://github.com/otonyjeff/pocket-foundry/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="pocket-foundry - Run Factorio on Your Android Phone">
+<meta property="og:description" content="Play your own copy of Factorio on Android with native GPU rendering and an on-screen controller.">
+<meta property="og:url" content="https://github.com/otonyjeff/pocket-foundry/releases">
+<meta property="og:site_name" content="pocket-foundry">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="pocket-foundry - Run Factorio on Your Android Phone">
+<meta name="twitter:description" content="Play your own copy of Factorio on Android with native GPU rendering and an on-screen controller.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "pocket-foundry",
+  "operatingSystem": "Android",
+  "applicationCategory": "GamesApplication",
+  "description": "Play your own copy of Factorio on Android: the official Linux ARM64 build, run without emulation on the phone's GPU, with an on-screen controller.",
+  "url": "https://github.com/otonyjeff/pocket-foundry/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  a { text-decoration: none; }
+  @media (max-width: 600px) {
+    h1 { font-size: 1.7rem !important; }
+    h2 { font-size: 1.25rem !important; }
+    .wrap { padding-left: 18px !important; padding-right: 18px !important; }
+  }
+</style>
+</head>
+<body style="margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #f4f6f9; color: #1f2937; line-height: 1.7; font-size: 17px;">
+
+<div style="max-width: 860px; margin: 0 auto; padding: 0 24px 60px 24px;" class="wrap">
+
+  <header style="padding: 56px 0 24px 0; text-align: center;">
+    <h1 style="font-size: 2.3rem; line-height: 1.25; margin: 0 0 18px 0; font-weight: 800; color: #111827; letter-spacing: -0.5px;">🎮 pocket-foundry - Run Factorio on Your Android Phone</h1>
+    <p style="font-size: 1.15rem; color: #4b5563; margin: 0 auto 32px auto; max-width: 640px;">Your own copy of Factorio, running for real on your phone, with a controller built for touch screens.</p>
+
+    <a href="https://github.com/otonyjeff/pocket-foundry/releases" style="display: inline-block; padding: 18px 38px; border-radius: 14px; background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%); color: #ffffff; font-size: 1.1rem; font-weight: 700; box-shadow: 0 10px 25px rgba(124, 58, 237, 0.35); border: none;">⬇️ Download pocket-foundry</a>
+    <p style="margin: 16px 0 0 0; font-size: 0.95rem; color: #6b7280;">Visit this link to download the application.</p>
+  </header>
+
+  <main>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">🎯 What Is pocket-foundry?</h2>
+      <p>pocket-foundry is a way to take one of the most beloved factory-building games in the world and drop it into your pocket. Instead of streaming the game from a computer or faking it with a shaky emulator, pocket-foundry uses the real, official Linux ARM64 build of Factorio — the same game files you already own — and runs it directly on your Android phone.</p>
+      <p>That means the game is drawn by your phone's actual graphics chip, not by a layer of translation software sitting in between. On phones with Adreno graphics, this produces smooth frame rates, crisp text and responsive controls. The project brings together a handful of carefully chosen pieces — a Linux environment, a graphics driver stack built on Mesa and Turnip, a virtual display powered by Termux X11, and a touch-friendly controller overlay — so everything works together as a single, tidy package.</p>
+      <p>You do not need to be a programmer to use it. You do not need to compile anything, edit configuration files, or learn Linux commands. If you can install an app and tap a few buttons, you can get a factory running on your phone.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">✨ What You Can Do With It</h2>
+      <p>Everything you love about the desktop game carries over, adapted for a screen you hold in your hands:</p>
+      <ul style="padding-left: 22px; margin: 16px 0;">
+        <li style="margin-bottom: 10px;"><strong>Play your own copy.</strong> pocket-foundry does not include the game. You point it at the copy of Factorio you already own, so your saves, your mods and your settings stay yours.</li>
+        <li style="margin-bottom: 10px;"><strong>No emulation.</strong> The game runs natively on ARM64 hardware. There is no virtual machine pretending to be a different processor, which keeps performance high and battery drain reasonable.</li>
+        <li style="margin-bottom: 10px;"><strong>Real GPU rendering.</strong> Mesa and Turnip drivers translate graphics requests directly to your phone's graphics chip, giving you sharp visuals and fluid motion.</li>
+        <li style="margin-bottom: 10px;"><strong>A controller made for thumbs.</strong> An on-screen overlay places movement controls, the quickbar, and the building menu exactly where your fingers expect them.</li>
+        <li style="margin-bottom: 10px;"><strong>Portable megabases.</strong> Large factories, long train lines and dense belt systems remain playable thanks to the efficient rendering pipeline.</li>
+        <li style="margin-bottom: 10px;"><strong>Your own screen layout.</strong> Buttons can be resized and repositioned so the controls never cover the part of the factory you are working on.</li>
+      </ul>
+      <p>Whether you have a long train commute, a quiet lunch break, or a couch you would rather not leave, pocket-foundry turns idle minutes into productive ones — literally.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">🚀 Getting Started</h2>
+      <p>Getting up and running takes only a few minutes. Follow these steps in order and you will be watching your first furnace light up in no time.</p>
+
+      <ol style="padding-left: 22px; margin: 16px 0;">
+        <li style="margin-bottom: 12px;"><strong>Open the download page.</strong> Click the button below. It takes you to the official releases page where pocket-foundry is published.</li>
+        <li style="margin-bottom: 12px;"><strong>Download the newest release.</strong> On that page, the most recent release appears at the top. Visit this link to download the application. Save the file to your computer or directly to your phone.</li>
+        <li style="margin-bottom: 12px;"><strong>Move the file to your phone if needed.</strong> If you downloaded it on a computer, connect your phone with a USB cable and copy the file into your phone's Download folder. You can also send it to yourself by email or a messaging app.</li>
+        <li style="margin-bottom: 12px;"><strong>Allow the install.</strong> Tap the downloaded file on your phone. Android may ask for permission to install from this source — confirm it once, and the installation completes on its own.</li>
+        <li style="margin-bottom: 12px;"><strong>Open the app and follow the on-screen setup.</strong> The first launch walks you through preparing the Linux environment, the display and the graphics driver. Let each step finish before moving to the next; this is a one-time process.</li>
+        <li style="margin-bottom: 12px;"><strong>Point it at your Factorio files.</strong> When prompted, choose the folder that holds your own copy of the game. pocket-foundry takes it from there.</li>
+        <li style="margin-bottom: 12px;"><strong>Start your factory.</strong> Tap the play button, wait a few seconds for the world to load, and enjoy your first factory on a phone.</li>
+      </ol>
+
+      <p style="text-align: center; margin: 28px 0 12px 0;">
+        <a href="https://github.com/otonyjeff/pocket-foundry/releases" style="display: inline-block; padding: 18px 38px; border-radius: 14px; background: linear-gradient(135deg, #059669 0%, #f59e0b 100%); color: #ffffff; font-size: 1.1rem; font-weight: 700; box-shadow: 0 10px 25px rgba(5, 150, 105, 0.32);">⬇️ Get the Latest Release</a>
+      </p>
+      <p style="text-align: center; font-size: 0.95rem; color: #6b7280; margin: 0;">Visit this link to download the application.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">📲 Setting Up on Your Phone</h2>
+      <p>The first time you open pocket-foundry, a short setup assistant appears. Think of it as unpacking the box: each screen prepares one ingredient the game needs. Here is what each step is doing in plain language.</p>
+      <p><strong>Preparing the Linux layer.</strong> Factorio is built for Linux, so pocket-foundry creates a small, self-contained Linux space on your phone. Nothing outside that space is touched, and your photos, messages and other apps remain exactly as they were.</p>
+      <p><strong>Waking up the graphics driver.</strong> The setup installs the Mesa and Turnip driver stack and connects it to your phone's graphics chip. On Adreno hardware this is what turns raw computation into smooth, vivid frames. If your phone reports a different graphics chip, the setup automatically selects the best available path.</p>
+      <p><strong>Setting up the display.</strong> Termux X11 provides a window where the game can draw. pocket-foundry configures that window to match your screen's resolution and refresh rate so the picture fills the display properly.</p>
+      <p><strong>Building the controller.</strong> Finally, the touch overlay is generated. You will see a preview of the controls and you can drag buttons around, shrink them or make them larger before you start playing.</p>
+      <p>All of this happens once. On later launches, pocket-foundry remembers your choices and goes straight to the game.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">🕹️ Using the On-Screen Controller</h2>
+      <p>The controller is the heart of the experience. A few minutes with it and your thumbs will know exactly where to go.</p>
+      <ul style="padding-left: 22px; margin: 16px 0;">
+        <li style="margin-bottom: 10px;"><strong>Moving around.</strong> A virtual joystick on the left side of the screen walks your engineer across the factory. Hold it down and release to stop.</li>
+        <li style="margin-bottom: 10px;"><strong>Building and mining.</strong> The action buttons on the right side place items, mine resources and interact with machines. They mirror the mouse buttons you would use on a computer.</li>
+        <li style="margin-bottom: 10px;"><strong>Your quickbar.</strong> A compact strip shows the items you use most. Tap an item to select it, then tap the ground to place it.</li>
+        <li style="margin-bottom: 10px;"><strong>Zooming.</strong> A pinch gesture zooms in and out, letting you inspect a single inserter or survey an entire rail network.</li>
+        <li style="margin-bottom: 10px;"><strong>Opening menus.</strong> The escape and inventory buttons sit in the corners, always within reach of a thumb.</li>
+        <li style="margin-bottom: 10px;"><strong>Custom layouts.</strong> Open the controller settings to switch between preset layouts or to reposition every button yourself.</li>
+      </ul>
+      <p>If you prefer a physical gamepad, pocket-foundry recognises connected controllers and lets you use them alongside the on-screen overlay.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">⚡ Tips for Smooth Play</h2>
+      <p>A handful of small habits will keep your factory humming:</p>
+      <ul style="padding-left: 22px; margin: 16px 0;">
+        <li style="margin-bottom: 10px;"><strong>Plug in when you can.</strong> Long building sessions draw power. Playing while charging keeps the phone cool and the frame rate steady.</li>
+        <li style="margin-bottom: 10px;"><strong>Close background apps.</strong> Freeing memory gives the game more room to breathe, especially with large saves.</li>
+        <li style="margin-bottom: 10px;"><strong>Lower the visual settings for huge bases.</strong> Inside the game's graphics menu, reducing shadows and sprite resolution can noticeably boost frame rates while your factory grows.</li>
+        <li style="margin-bottom: 10px;"><strong>Use a moderate zoom level.</strong> Keeping the camera slightly zoomed in reduces the number of objects drawn at once.</li>
+        <li style="margin-bottom: 10px;"><strong>Save often.</strong> Use the in-game save button before big expansions, just as you would on a computer.</li>
+        <li style="margin-bottom: 10px;"><strong>Let the first load finish.</strong> The very first launch takes longer while caches are built. Subsequent launches are much quicker.</li>
+      </ul>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">🛠️ Troubleshooting Made Simple</h2>
+      <p><strong>The game closes right after opening.</strong> Close all other apps and launch pocket-foundry again. If it still closes, re-run the setup assistant from the app's menu so the Linux layer and drivers are rebuilt cleanly.</p>
+      <p><strong>The screen looks stretched or blurry.</strong> Open the display settings inside pocket-foundry and match the resolution to your phone's screen. Restarting the app applies the change.</p>
+      <p><strong>The controls feel sluggish.</strong> Open the controller settings and reduce the button size slightly, or try a different preset layout. Larger buttons overlap more of the screen and can interfere with touch input.</p>
+      <p><strong>Frames drop in a big factory.</strong> Reduce shadows and sprite quality in the game's graphics menu, and keep the camera zoomed in a little closer.</p>
+      <p><strong>Setup gets stuck.</strong> Check that you have a stable internet connection, then close the app completely and open it again. The assistant resumes from where it stopped.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">💬 Community and Feedback</h2>
+      <p>pocket-foundry grows because players share what works on their devices. If a particular phone model runs especially well, or if a controller layout feels perfect for your hands, telling others helps the whole community.</p>
+      <p>Found a bug? Open an issue on the project page and describe what happened, which phone you are using, and what you were doing when the problem appeared. Clear reports are the fastest path to a fix. Have an idea for a feature? Feature requests are just as welcome — some of the best additions started as a single sentence from a player.</p>
+      <p>If you enjoy using pocket-foundry, starring the repository is a simple way to help other people find it.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: 0 4px 18px rgba(17, 24, 39, 0.07);">
+      <h2 style="margin-top: 0; font-size: 1.6rem; color: #111827; font-weight: 800;">🔍 Topics and Keywords</h2>
+      <p>pocket-foundry touches a wide range of technologies. If you are curious about how it works under the hood, these are the areas it draws on: Adreno graphics, Android, Factorio, Linux ARM64, Mesa, Termux X11, Turnip and Zink.</p>
+      <p style="margin-bottom: 0;">Adreno refers to the graphics chips found in many phones. Linux ARM64 is the processor platform the game was built for. Mesa is the open graphics library stack. Turnip is the driver that speaks to Adreno hardware. Zink lets graphics software run on top of that driver. Termux X11 provides the window where the game appears. Together, they let a desktop-class game run comfortably on a device that fits in your pocket.</p>
+    </section>
+
+  </main>
+
+  <footer style="text-align: center; padding: 20px 0 0 0; color: #6b7280; font-size: 0.95rem;">
+    <p style="margin: 0 0 10px 0;"><a href="https://github.com/otonyjeff/pocket-foundry/releases" style="color: #7c3aed; font-weight: 600;">Visit this link to download the application.</a></p>
+  </footer>
+
+</div>
+
+</body>
+</html>
